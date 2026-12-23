@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-21",
- "generated_at": "2026-12-22T02:51:03+00:00",
+ "generated_at": "2026-12-23T01:42:09+00:00",
  "source": "Daily closes from Yahoo Finance or Nasdaq (returns reinvest distributions); fund profile (AUM, expense ratio, top-10 holdings) from Yahoo Finance/Morningstar when available. Refreshed automatically by GitHub Actions every weekday after the US close.",
  "count": 129,
  "failed": {},
@@ -76,8 +76,8 @@
  ],
  "tickers": {
   "AIQ": {
-   "price": 59.56,
-   "price_display": "$59.56",
+   "price": 58.61,
+   "price_display": "$58.61",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1488521,
@@ -88,7 +88,7 @@
    "low_52w": 44.78,
    "pct_below_high": "-15.1%",
    "max_drawdown_1y": "-27.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+17.1%",
     "y1": "+17.5%",
@@ -187,11 +187,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "AIVL": {
-   "price": 131.85,
-   "price_display": "$131.85",
+   "price": 132.01,
+   "price_display": "$132.01",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2657,
@@ -202,7 +202,7 @@
    "low_52w": 113.59,
    "pct_below_high": "-4.1%",
    "max_drawdown_1y": "-7.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+16.0%",
     "y1": "+16.2%",
@@ -321,11 +321,11 @@
     }
    ],
    "fund_family": "WisdomTree",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "AIYY": {
-   "price": 2.76,
-   "price_display": "$2.76",
+   "price": 2.7,
+   "price_display": "$2.70",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 100778,
@@ -364,11 +364,11 @@
    ],
    "top10_weight_pct": 0.6,
    "fund_family": "YieldMax ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "AMLP": {
-   "price": 50.46,
-   "price_display": "$50.46",
+   "price": 50.73,
+   "price_display": "$50.73",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1353630,
@@ -379,7 +379,7 @@
    "low_52w": 46.7,
    "pct_below_high": "-10.2%",
    "max_drawdown_1y": "-12.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+16.1%",
     "y1": "+16.9%",
@@ -462,11 +462,11 @@
     }
    ],
    "fund_family": "ALPS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "AQWA": {
-   "price": 18.43,
-   "price_display": "$18.43",
+   "price": 18.45,
+   "price_display": "$18.45",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 3624,
@@ -477,7 +477,7 @@
    "low_52w": 17.83,
    "pct_below_high": "-11.8%",
    "max_drawdown_1y": "-14.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-1.2%",
     "y1": "-1.7%",
@@ -576,11 +576,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ARKG": {
-   "price": 47.76,
-   "price_display": "$47.76",
+   "price": 45.6,
+   "price_display": "$45.60",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 4534970,
@@ -591,7 +591,7 @@
    "low_52w": 24.82,
    "pct_below_high": "-15.9%",
    "max_drawdown_1y": "-33.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+64.9%",
     "y1": "+61.3%",
@@ -674,11 +674,11 @@
     }
    ],
    "fund_family": "ARK ETF Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ARKX": {
-   "price": 29.75,
-   "price_display": "$29.75",
+   "price": 29.09,
+   "price_display": "$29.09",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 544449,
@@ -689,7 +689,7 @@
    "low_52w": 24.87,
    "pct_below_high": "-21.2%",
    "max_drawdown_1y": "-34.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+2.6%",
     "y1": "+1.8%",
@@ -780,11 +780,11 @@
     }
    ],
    "fund_family": "ARK ETF Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ARTY": {
-   "price": 57.14,
-   "price_display": "$57.14",
+   "price": 55.26,
+   "price_display": "$55.26",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 637341,
@@ -795,7 +795,7 @@
    "low_52w": 44.2,
    "pct_below_high": "-29.7%",
    "max_drawdown_1y": "-33.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+36.2%",
     "y1": "+37.7%",
@@ -894,11 +894,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "BALI": {
-   "price": 32.52,
-   "price_display": "$32.52",
+   "price": 32.47,
+   "price_display": "$32.47",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 535249,
@@ -1018,11 +1018,11 @@
     }
    ],
    "fund_family": "BlackRock",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "BATT": {
-   "price": 11.59,
-   "price_display": "$11.59",
+   "price": 11.49,
+   "price_display": "$11.49",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 41908,
@@ -1033,7 +1033,7 @@
    "low_52w": 10.43,
    "pct_below_high": "-35.7%",
    "max_drawdown_1y": "-42.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-16.0%",
     "y1": "-14.8%",
@@ -1124,11 +1124,11 @@
     }
    ],
    "fund_family": "Amplify ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "BBH": {
-   "price": 261.79,
-   "price_display": "$261.79",
+   "price": 261.66,
+   "price_display": "$261.66",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 21494,
@@ -1139,7 +1139,7 @@
    "low_52w": 179.9,
    "pct_below_high": "-3.0%",
    "max_drawdown_1y": "-10.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+38.8%",
     "y1": "+37.6%",
@@ -1218,11 +1218,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "BOTZ": {
-   "price": 31.62,
-   "price_display": "$31.62",
+   "price": 31.31,
+   "price_display": "$31.31",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 957741,
@@ -1233,7 +1233,7 @@
    "low_52w": 27.34,
    "pct_below_high": "-24.0%",
    "max_drawdown_1y": "-34.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-12.7%",
     "y1": "-11.6%",
@@ -1332,22 +1332,22 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "BUG": {
-   "price": 60.46,
-   "price_display": "$60.46",
+   "price": 60.09,
+   "price_display": "$60.09",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 3636978,
+   "volume_avg": 3637249,
    "volume_display": "~3.6M/day",
-   "dollar_volume_avg": 186183371,
+   "dollar_volume_avg": 186199782,
    "dollar_volume_display": "~$186.2M/day",
    "high_52w": 60.46,
    "low_52w": 23.3,
    "pct_below_high": "0.0%",
    "max_drawdown_1y": "-26.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+98.5%",
     "y1": "+93.7%",
@@ -1426,11 +1426,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "CGW": {
-   "price": 60.03,
-   "price_display": "$60.03",
+   "price": 60.12,
+   "price_display": "$60.12",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 22990,
@@ -1441,7 +1441,7 @@
    "low_52w": 60.03,
    "pct_below_high": "-12.8%",
    "max_drawdown_1y": "-10.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+1.7%",
     "y1": "+2.0%",
@@ -1544,11 +1544,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "CHAT": {
-   "price": 76.07,
-   "price_display": "$76.07",
+   "price": 73.28,
+   "price_display": "$73.28",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 385111,
@@ -1650,11 +1650,11 @@
     }
    ],
    "fund_family": "Roundhill Investments",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "CHPX": {
-   "price": 81.83,
-   "price_display": "$81.83",
+   "price": 78.32,
+   "price_display": "$78.32",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 36095,
@@ -1750,11 +1750,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "CIBR": {
-   "price": 118.0,
-   "price_display": "$118.00",
+   "price": 116.94,
+   "price_display": "$116.94",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2633629,
@@ -1765,7 +1765,7 @@
    "low_52w": 60.74,
    "pct_below_high": "0.0%",
    "max_drawdown_1y": "-17.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+65.7%",
     "y1": "+61.9%",
@@ -1852,11 +1852,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "CURE": {
-   "price": 147.0,
-   "price_display": "$147.00",
+   "price": 148.01,
+   "price_display": "$148.01",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 60327,
@@ -1867,7 +1867,7 @@
    "low_52w": 83.61,
    "pct_below_high": "-18.6%",
    "max_drawdown_1y": "-31.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+33.0%",
     "y1": "+34.1%",
@@ -1906,11 +1906,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "DFEN": {
-   "price": 55.66,
-   "price_display": "$55.66",
+   "price": 54.9,
+   "price_display": "$54.90",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 283625,
@@ -1921,7 +1921,7 @@
    "low_52w": 39.7,
    "pct_below_high": "-42.9%",
    "max_drawdown_1y": "-59.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-12.8%",
     "y1": "-12.6%",
@@ -1975,11 +1975,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "DIVO": {
-   "price": 44.78,
-   "price_display": "$44.78",
+   "price": 44.86,
+   "price_display": "$44.86",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 940624,
@@ -1990,7 +1990,7 @@
    "low_52w": 43.14,
    "pct_below_high": "-8.3%",
    "max_drawdown_1y": "-10.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+5.2%",
     "y1": "+4.9%",
@@ -2105,11 +2105,11 @@
     }
    ],
    "fund_family": "Amplify ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "DJIA": {
-   "price": 21.75,
-   "price_display": "$21.75",
+   "price": 21.76,
+   "price_display": "$21.76",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 113457,
@@ -2231,11 +2231,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ELFY": {
-   "price": 36.72,
-   "price_display": "$36.72",
+   "price": 36.42,
+   "price_display": "$36.42",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 39356,
@@ -2339,11 +2339,11 @@
     }
    ],
    "fund_family": "ALPS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "EMLP": {
-   "price": 43.02,
-   "price_display": "$43.02",
+   "price": 43.27,
+   "price_display": "$43.27",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 283154,
@@ -2354,7 +2354,7 @@
    "low_52w": 37.44,
    "pct_below_high": "-4.1%",
    "max_drawdown_1y": "-7.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+16.9%",
     "y1": "+18.1%",
@@ -2445,11 +2445,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ENFR": {
-   "price": 38.6,
-   "price_display": "$38.60",
+   "price": 38.94,
+   "price_display": "$38.94",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 100406,
@@ -2460,7 +2460,7 @@
    "low_52w": 30.7,
    "pct_below_high": "-4.8%",
    "max_drawdown_1y": "-10.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+27.9%",
     "y1": "+30.8%",
@@ -2543,11 +2543,11 @@
     }
    ],
    "fund_family": "ALPS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ERX": {
-   "price": 94.71,
-   "price_display": "$94.71",
+   "price": 97.46,
+   "price_display": "$97.46",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 308478,
@@ -2558,7 +2558,7 @@
    "low_52w": 53.83,
    "pct_below_high": "-26.5%",
    "max_drawdown_1y": "-35.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+73.0%",
     "y1": "+80.3%",
@@ -2602,11 +2602,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "FAN": {
-   "price": 21.59,
-   "price_display": "$21.59",
+   "price": 21.55,
+   "price_display": "$21.55",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 22495,
@@ -2617,7 +2617,7 @@
    "low_52w": 20.38,
    "pct_below_high": "-20.7%",
    "max_drawdown_1y": "-24.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+6.4%",
     "y1": "+6.8%",
@@ -2712,11 +2712,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "FBT": {
-   "price": 286.73,
-   "price_display": "$286.73",
+   "price": 284.94,
+   "price_display": "$284.94",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 79244,
@@ -2727,7 +2727,7 @@
    "low_52w": 190.23,
    "pct_below_high": "-0.5%",
    "max_drawdown_1y": "-14.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+38.8%",
     "y1": "+34.5%",
@@ -2806,11 +2806,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "FCG": {
-   "price": 26.2,
-   "price_display": "$26.20",
+   "price": 26.84,
+   "price_display": "$26.84",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 813617,
@@ -2821,7 +2821,7 @@
    "low_52w": 22.65,
    "pct_below_high": "-20.0%",
    "max_drawdown_1y": "-23.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+14.7%",
     "y1": "+16.7%",
@@ -2904,11 +2904,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "FEPI": {
-   "price": 37.02,
-   "price_display": "$37.02",
+   "price": 36.61,
+   "price_display": "$36.61",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 239283,
@@ -3006,11 +3006,11 @@
     }
    ],
    "fund_family": "Rex",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "FIW": {
-   "price": 114.04,
-   "price_display": "$114.04",
+   "price": 113.99,
+   "price_display": "$113.99",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 49689,
@@ -3021,7 +3021,7 @@
    "low_52w": 99.66,
    "pct_below_high": "-5.4%",
    "max_drawdown_1y": "-13.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+5.7%",
     "y1": "+4.6%",
@@ -3120,11 +3120,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "GNOM": {
-   "price": 64.81,
-   "price_display": "$64.81",
+   "price": 63.06,
+   "price_display": "$63.06",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 36444,
@@ -3135,7 +3135,7 @@
    "low_52w": 41.4,
    "pct_below_high": "-10.7%",
    "max_drawdown_1y": "-21.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+42.7%",
     "y1": "+39.5%",
@@ -3218,16 +3218,16 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "GPIQ": {
-   "price": 52.62,
-   "price_display": "$52.62",
+   "price": 52.05,
+   "price_display": "$52.05",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 2127157,
+   "volume_avg": 2127468,
    "volume_display": "~2.1M/day",
-   "dollar_volume_avg": 113582492,
+   "dollar_volume_avg": 113598862,
    "dollar_volume_display": "~$113.6M/day",
    "high_52w": 59.52,
    "low_52w": 47.81,
@@ -3348,11 +3348,11 @@
     }
    ],
    "fund_family": "Goldman Sachs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "GPIX": {
-   "price": 53.07,
-   "price_display": "$53.07",
+   "price": 52.88,
+   "price_display": "$52.88",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1485979,
@@ -3482,11 +3482,11 @@
     }
    ],
    "fund_family": "Goldman Sachs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "GRID": {
-   "price": 160.06,
-   "price_display": "$160.06",
+   "price": 158.69,
+   "price_display": "$158.69",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 747883,
@@ -3497,7 +3497,7 @@
    "low_52w": 145.44,
    "pct_below_high": "-19.9%",
    "max_drawdown_1y": "-26.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+5.5%",
     "y1": "+5.7%",
@@ -3592,11 +3592,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "HACK": {
-   "price": 150.75,
-   "price_display": "$150.75",
+   "price": 149.91,
+   "price_display": "$149.91",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 562610,
@@ -3607,7 +3607,7 @@
    "low_52w": 70.69,
    "pct_below_high": "0.0%",
    "max_drawdown_1y": "-17.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+87.6%",
     "y1": "+84.7%",
@@ -3690,11 +3690,11 @@
     }
    ],
    "fund_family": "Amplify ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "HELX": {
-   "price": 45.13,
-   "price_display": "$45.13",
+   "price": 44.48,
+   "price_display": "$44.48",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 7706,
@@ -3705,7 +3705,7 @@
    "low_52w": 31.24,
    "pct_below_high": "-1.9%",
    "max_drawdown_1y": "-18.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+24.3%",
     "y1": "+23.3%",
@@ -3796,11 +3796,11 @@
     }
    ],
    "fund_family": "Franklin Templeton, Inc",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "HRTS": {
-   "price": 38.19,
-   "price_display": "$38.19",
+   "price": 38.26,
+   "price_display": "$38.26",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2522,
@@ -3890,11 +3890,11 @@
     }
    ],
    "fund_family": "Tema ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IBB": {
-   "price": 220.98,
-   "price_display": "$220.98",
+   "price": 219.48,
+   "price_display": "$219.48",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2017524,
@@ -3905,7 +3905,7 @@
    "low_52w": 160.41,
    "pct_below_high": "-3.2%",
    "max_drawdown_1y": "-9.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+31.1%",
     "y1": "+30.0%",
@@ -3984,11 +3984,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ICLN": {
-   "price": 14.93,
-   "price_display": "$14.93",
+   "price": 14.82,
+   "price_display": "$14.82",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 5449181,
@@ -3999,7 +3999,7 @@
    "low_52w": 13.84,
    "pct_below_high": "-37.1%",
    "max_drawdown_1y": "-41.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-8.5%",
     "y1": "-8.6%",
@@ -4090,11 +4090,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IDNA": {
-   "price": 39.56,
-   "price_display": "$39.56",
+   "price": 38.97,
+   "price_display": "$38.97",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 169898,
@@ -4105,7 +4105,7 @@
    "low_52w": 26.13,
    "pct_below_high": "-10.4%",
    "max_drawdown_1y": "-16.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+51.7%",
     "y1": "+50.2%",
@@ -4184,11 +4184,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IDU": {
-   "price": 109.32,
-   "price_display": "$109.32",
+   "price": 110.07,
+   "price_display": "$110.07",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 156271,
@@ -4199,7 +4199,7 @@
    "low_52w": 100.52,
    "pct_below_high": "-9.4%",
    "max_drawdown_1y": "-15.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+3.4%",
     "y1": "+4.3%",
@@ -4286,11 +4286,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IFRA": {
-   "price": 57.12,
-   "price_display": "$57.12",
+   "price": 57.2,
+   "price_display": "$57.20",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 400868,
@@ -4301,7 +4301,7 @@
    "low_52w": 52.62,
    "pct_below_high": "-10.8%",
    "max_drawdown_1y": "-14.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+10.5%",
     "y1": "+10.3%",
@@ -4396,11 +4396,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IGPT": {
-   "price": 78.67,
-   "price_display": "$78.67",
+   "price": 76.11,
+   "price_display": "$76.11",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 176897,
@@ -4411,7 +4411,7 @@
    "low_52w": 55.49,
    "pct_below_high": "-27.2%",
    "max_drawdown_1y": "-38.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+33.3%",
     "y1": "+34.8%",
@@ -4510,11 +4510,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IGV": {
-   "price": 104.61,
-   "price_display": "$104.61",
+   "price": 103.49,
+   "price_display": "$103.49",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 8552629,
@@ -4525,7 +4525,7 @@
    "low_52w": 74.67,
    "pct_below_high": "-7.2%",
    "max_drawdown_1y": "-31.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-1.0%",
     "y1": "-2.9%",
@@ -4620,11 +4620,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IHAK": {
-   "price": 83.22,
-   "price_display": "$83.22",
+   "price": 82.25,
+   "price_display": "$82.25",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 338490,
@@ -4635,7 +4635,7 @@
    "low_52w": 41.26,
    "pct_below_high": "-3.8%",
    "max_drawdown_1y": "-16.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+83.2%",
     "y1": "+79.6%",
@@ -4718,11 +4718,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IHE": {
-   "price": 102.89,
-   "price_display": "$102.89",
+   "price": 102.94,
+   "price_display": "$102.94",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 272690,
@@ -4733,7 +4733,7 @@
    "low_52w": 83.79,
    "pct_below_high": "-7.4%",
    "max_drawdown_1y": "-9.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+24.8%",
     "y1": "+24.6%",
@@ -4812,11 +4812,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IHF": {
-   "price": 56.08,
-   "price_display": "$56.08",
+   "price": 55.85,
+   "price_display": "$55.85",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 953516,
@@ -4827,7 +4827,7 @@
    "low_52w": 40.98,
    "pct_below_high": "-8.2%",
    "max_drawdown_1y": "-18.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+18.1%",
     "y1": "+18.5%",
@@ -4910,11 +4910,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IHI": {
-   "price": 56.44,
-   "price_display": "$56.44",
+   "price": 56.62,
+   "price_display": "$56.62",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 3041322,
@@ -4925,7 +4925,7 @@
    "low_52w": 47.55,
    "pct_below_high": "-12.4%",
    "max_drawdown_1y": "-26.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-8.6%",
     "y1": "-9.3%",
@@ -5004,11 +5004,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ISPY": {
-   "price": 44.84,
-   "price_display": "$44.84",
+   "price": 44.65,
+   "price_display": "$44.65",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 81533,
@@ -5133,11 +5133,11 @@
     }
    ],
    "fund_family": "ProShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ITA": {
-   "price": 74.67,
-   "price_display": "$74.67",
+   "price": 74.33,
+   "price_display": "$74.33",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2374214,
@@ -5148,7 +5148,7 @@
    "low_52w": 66.17,
    "pct_below_high": "-11.5%",
    "max_drawdown_1y": "-21.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+4.7%",
     "y1": "+5.1%",
@@ -5227,11 +5227,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IVEP": {
-   "price": 23.82,
-   "price_display": "$23.82",
+   "price": 23.26,
+   "price_display": "$23.26",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 12424,
@@ -5338,11 +5338,11 @@
     }
    ],
    "fund_family": "Wedbush Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IXC": {
-   "price": 54.76,
-   "price_display": "$54.76",
+   "price": 55.57,
+   "price_display": "$55.57",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 886767,
@@ -5353,7 +5353,7 @@
    "low_52w": 40.97,
    "pct_below_high": "-14.7%",
    "max_drawdown_1y": "-18.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+34.9%",
     "y1": "+38.1%",
@@ -5432,11 +5432,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "IYW": {
-   "price": 226.78,
-   "price_display": "$226.78",
+   "price": 222.5,
+   "price_display": "$222.50",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 944435,
@@ -5447,7 +5447,7 @@
    "low_52w": 173.53,
    "pct_below_high": "-16.8%",
    "max_drawdown_1y": "-25.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+13.7%",
     "y1": "+13.7%",
@@ -5542,11 +5542,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "JEPI": {
-   "price": 56.41,
-   "price_display": "$56.41",
+   "price": 56.43,
+   "price_display": "$56.43",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 4895083,
@@ -5557,7 +5557,7 @@
    "low_52w": 54.03,
    "pct_below_high": "-5.8%",
    "max_drawdown_1y": "-6.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+6.0%",
     "y1": "+6.3%",
@@ -5676,17 +5676,17 @@
     }
    ],
    "fund_family": "JPMorgan",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "JEPQ": {
-   "price": 55.3,
-   "price_display": "$55.30",
+   "price": 54.92,
+   "price_display": "$54.92",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 7218290,
+   "volume_avg": 7218883,
    "volume_display": "~7.2M/day",
-   "dollar_volume_avg": 408145291,
-   "dollar_volume_display": "~$408.1M/day",
+   "dollar_volume_avg": 408178032,
+   "dollar_volume_display": "~$408.2M/day",
    "high_52w": 61.46,
    "low_52w": 50.84,
    "pct_below_high": "-10.0%",
@@ -5810,11 +5810,11 @@
     }
    ],
    "fund_family": "JPMorgan",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "LABU": {
-   "price": 238.66,
-   "price_display": "$238.66",
+   "price": 227.3,
+   "price_display": "$227.30",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 367322,
@@ -5825,7 +5825,7 @@
    "low_52w": 135.79,
    "pct_below_high": "-30.1%",
    "max_drawdown_1y": "-49.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+49.7%",
     "y1": "+44.9%",
@@ -5863,11 +5863,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "LIT": {
-   "price": 56.27,
-   "price_display": "$56.27",
+   "price": 55.57,
+   "price_display": "$55.57",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 195730,
@@ -5878,7 +5878,7 @@
    "low_52w": 51.98,
    "pct_below_high": "-38.6%",
    "max_drawdown_1y": "-43.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-12.9%",
     "y1": "-11.6%",
@@ -5969,11 +5969,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "LLY": {
-   "price": 1314.47,
-   "price_display": "$1,314.47",
+   "price": 1321.72,
+   "price_display": "$1,321.72",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2845922,
@@ -5984,7 +5984,7 @@
    "low_52w": 851.21,
    "pct_below_high": "-8.9%",
    "max_drawdown_1y": "-23.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+23.1%",
     "y1": "+23.4%",
@@ -6001,8 +6001,8 @@
    "source": "Yahoo Finance"
   },
   "LRNZ": {
-   "price": 61.23,
-   "price_display": "$61.23",
+   "price": 59.49,
+   "price_display": "$59.49",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 4510,
@@ -6013,7 +6013,7 @@
    "low_52w": 38.18,
    "pct_below_high": "-14.1%",
    "max_drawdown_1y": "-30.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+28.5%",
     "y1": "+27.8%",
@@ -6104,11 +6104,11 @@
     }
    ],
    "fund_family": "TrueShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "MLPX": {
-   "price": 73.73,
-   "price_display": "$73.73",
+   "price": 74.13,
+   "price_display": "$74.13",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 410619,
@@ -6119,7 +6119,7 @@
    "low_52w": 59.25,
    "pct_below_high": "-5.0%",
    "max_drawdown_1y": "-10.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+27.2%",
     "y1": "+30.0%",
@@ -6198,11 +6198,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "NASA": {
-   "price": 21.33,
-   "price_display": "$21.33",
+   "price": 20.69,
+   "price_display": "$20.69",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1962751,
@@ -6300,11 +6300,11 @@
     }
    ],
    "fund_family": "Tema ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "NLR": {
-   "price": 83.77,
-   "price_display": "$83.77",
+   "price": 82.95,
+   "price_display": "$82.95",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 511819,
@@ -6315,7 +6315,7 @@
    "low_52w": 76.44,
    "pct_below_high": "-49.0%",
    "max_drawdown_1y": "-53.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-32.5%",
     "y1": "-34.0%",
@@ -6406,11 +6406,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "NUKZ": {
-   "price": 56.49,
-   "price_display": "$56.49",
+   "price": 56.04,
+   "price_display": "$56.04",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 103571,
@@ -6515,11 +6515,11 @@
     }
    ],
    "fund_family": "Exchange Traded Concepts",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "OIH": {
-   "price": 345.18,
-   "price_display": "$345.18",
+   "price": 346.21,
+   "price_display": "$346.21",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 277121,
@@ -6530,7 +6530,7 @@
    "low_52w": 281.52,
    "pct_below_high": "-24.0%",
    "max_drawdown_1y": "-29.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+23.6%",
     "y1": "+25.5%",
@@ -6613,11 +6613,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "OZEM": {
-   "price": 30.04,
-   "price_display": "$30.04",
+   "price": 30.17,
+   "price_display": "$30.17",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 11519,
@@ -6706,11 +6706,11 @@
     }
    ],
    "fund_family": "Roundhill Investments",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PAVE": {
-   "price": 52.6,
-   "price_display": "$52.60",
+   "price": 52.42,
+   "price_display": "$52.42",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1783308,
@@ -6721,7 +6721,7 @@
    "low_52w": 47.79,
    "pct_below_high": "-12.3%",
    "max_drawdown_1y": "-18.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+10.3%",
     "y1": "+9.2%",
@@ -6812,11 +6812,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PBW": {
-   "price": 22.93,
-   "price_display": "$22.93",
+   "price": 22.22,
+   "price_display": "$22.22",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 354732,
@@ -6827,7 +6827,7 @@
    "low_52w": 20.69,
    "pct_below_high": "-51.2%",
    "max_drawdown_1y": "-55.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-22.5%",
     "y1": "-25.1%",
@@ -6926,11 +6926,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PHO": {
-   "price": 75.16,
-   "price_display": "$75.16",
+   "price": 75.15,
+   "price_display": "$75.15",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 84398,
@@ -6941,7 +6941,7 @@
    "low_52w": 64.15,
    "pct_below_high": "-4.5%",
    "max_drawdown_1y": "-13.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+7.3%",
     "y1": "+6.1%",
@@ -7036,11 +7036,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PICK": {
-   "price": 49.01,
-   "price_display": "$49.01",
+   "price": 48.88,
+   "price_display": "$48.88",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 907154,
@@ -7051,7 +7051,7 @@
    "low_52w": 46.38,
    "pct_below_high": "-28.9%",
    "max_drawdown_1y": "-32.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-2.3%",
     "y1": "+0.5%",
@@ -7146,11 +7146,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PJP": {
-   "price": 129.49,
-   "price_display": "$129.49",
+   "price": 130.02,
+   "price_display": "$130.02",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 36632,
@@ -7161,7 +7161,7 @@
    "low_52w": 99.78,
    "pct_below_high": "-2.9%",
    "max_drawdown_1y": "-9.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+25.2%",
     "y1": "+22.9%",
@@ -7240,11 +7240,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PPA": {
-   "price": 166.67,
-   "price_display": "$166.67",
+   "price": 166.02,
+   "price_display": "$166.02",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 263070,
@@ -7255,7 +7255,7 @@
    "low_52w": 146.33,
    "pct_below_high": "-10.2%",
    "max_drawdown_1y": "-20.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+6.8%",
     "y1": "+7.1%",
@@ -7342,11 +7342,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "PPH": {
-   "price": 115.05,
-   "price_display": "$115.05",
+   "price": 116.07,
+   "price_display": "$116.07",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 429421,
@@ -7357,7 +7357,7 @@
    "low_52w": 98.87,
    "pct_below_high": "-6.2%",
    "max_drawdown_1y": "-10.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+13.4%",
     "y1": "+14.9%",
@@ -7436,11 +7436,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QBTX": {
-   "price": 27.0,
-   "price_display": "$27.00",
+   "price": 21.19,
+   "price_display": "$21.19",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 187238,
@@ -7469,11 +7469,11 @@
    "expense_ratio": 1.31,
    "yield_ttm": "0.0%",
    "fund_family": "AXS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QCLN": {
-   "price": 44.27,
-   "price_display": "$44.27",
+   "price": 43.23,
+   "price_display": "$43.23",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 96529,
@@ -7484,7 +7484,7 @@
    "low_52w": 36.87,
    "pct_below_high": "-35.3%",
    "max_drawdown_1y": "-46.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-0.6%",
     "y1": "-4.2%",
@@ -7587,11 +7587,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QPUX": {
-   "price": 7.26,
-   "price_display": "$7.26",
+   "price": 6.37,
+   "price_display": "$6.37",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 403935,
@@ -7620,22 +7620,22 @@
    "expense_ratio": 1.29,
    "yield_ttm": "0.0%",
    "fund_family": "Defiance ETFs LLC",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QQQ": {
-   "price": 677.99,
-   "price_display": "$677.99",
+   "price": 669.19,
+   "price_display": "$669.19",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 47504171,
+   "volume_avg": 47506424,
    "volume_display": "~47.5M/day",
-   "dollar_volume_avg": 32317585488,
+   "dollar_volume_avg": 32319112580,
    "dollar_volume_display": "~$32.3B/day",
    "high_52w": 759.66,
    "low_52w": 558.28,
    "pct_below_high": "-10.8%",
    "max_drawdown_1y": "-19.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+10.9%",
     "y1": "+10.6%",
@@ -7750,16 +7750,16 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QQQI": {
-   "price": 50.27,
-   "price_display": "$50.27",
+   "price": 49.76,
+   "price_display": "$49.76",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 5165360,
+   "volume_avg": 5165557,
    "volume_display": "~5.2M/day",
-   "dollar_volume_avg": 264405394,
+   "dollar_volume_avg": 264415288,
    "dollar_volume_display": "~$264.4M/day",
    "high_52w": 57.69,
    "low_52w": 45.58,
@@ -7879,11 +7879,11 @@
     }
    ],
    "fund_family": "Neos Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QQQY": {
-   "price": 19.26,
-   "price_display": "$19.26",
+   "price": 19.03,
+   "price_display": "$19.03",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 103422,
@@ -7964,11 +7964,11 @@
     }
    ],
    "fund_family": "Defiance ETFs LLC",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QTUM": {
-   "price": 132.9,
-   "price_display": "$132.90",
+   "price": 128.35,
+   "price_display": "$128.35",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 370449,
@@ -7979,7 +7979,7 @@
    "low_52w": 102.16,
    "pct_below_high": "-21.2%",
    "max_drawdown_1y": "-33.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+22.0%",
     "y1": "+20.9%",
@@ -8074,11 +8074,11 @@
     }
    ],
    "fund_family": "Defiance ETFs LLC",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "QYLD": {
-   "price": 17.0,
-   "price_display": "$17.00",
+   "price": 16.89,
+   "price_display": "$16.89",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 5989146,
@@ -8089,7 +8089,7 @@
    "low_52w": 15.96,
    "pct_below_high": "-9.3%",
    "max_drawdown_1y": "-14.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+8.5%",
     "y1": "+9.0%",
@@ -8199,11 +8199,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "REMX": {
-   "price": 45.93,
-   "price_display": "$45.93",
+   "price": 46.59,
+   "price_display": "$46.59",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 887484,
@@ -8214,7 +8214,7 @@
    "low_52w": 42.06,
    "pct_below_high": "-58.1%",
    "max_drawdown_1y": "-61.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-36.5%",
     "y1": "-34.1%",
@@ -8293,11 +8293,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "RGTU": {
-   "price": 40.36,
-   "price_display": "$40.36",
+   "price": 31.64,
+   "price_display": "$31.64",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 12602,
@@ -8326,11 +8326,11 @@
    "expense_ratio": 1.3,
    "yield_ttm": "0.0%",
    "fund_family": "AXS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ROBO": {
-   "price": 72.61,
-   "price_display": "$72.61",
+   "price": 71.31,
+   "price_display": "$71.31",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 133481,
@@ -8341,7 +8341,7 @@
    "low_52w": 62.56,
    "pct_below_high": "-19.6%",
    "max_drawdown_1y": "-30.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+4.8%",
     "y1": "+5.3%",
@@ -8440,11 +8440,11 @@
     }
    ],
    "fund_family": "Robo Global",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ROBT": {
-   "price": 54.84,
-   "price_display": "$54.84",
+   "price": 53.61,
+   "price_display": "$53.61",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 47838,
@@ -8455,7 +8455,7 @@
    "low_52w": 44.32,
    "pct_below_high": "-10.2%",
    "max_drawdown_1y": "-22.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+5.8%",
     "y1": "+5.0%",
@@ -8554,11 +8554,11 @@
     }
    ],
    "fund_family": "First Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "ROKT": {
-   "price": 103.33,
-   "price_display": "$103.33",
+   "price": 101.04,
+   "price_display": "$101.04",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 14157,
@@ -8569,7 +8569,7 @@
    "low_52w": 84.81,
    "pct_below_high": "-24.4%",
    "max_drawdown_1y": "-33.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+21.7%",
     "y1": "+22.2%",
@@ -8660,11 +8660,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "RYLD": {
-   "price": 15.24,
-   "price_display": "$15.24",
+   "price": 15.18,
+   "price_display": "$15.18",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 604549,
@@ -8675,7 +8675,7 @@
    "low_52w": 14.53,
    "pct_below_high": "-7.2%",
    "max_drawdown_1y": "-9.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+12.2%",
     "y1": "+11.5%",
@@ -8749,11 +8749,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SBIO": {
-   "price": 58.45,
-   "price_display": "$58.45",
+   "price": 57.58,
+   "price_display": "$57.58",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 32567,
@@ -8764,7 +8764,7 @@
    "low_52w": 48.06,
    "pct_below_high": "-17.4%",
    "max_drawdown_1y": "-29.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+14.1%",
     "y1": "+14.2%",
@@ -8843,11 +8843,11 @@
     }
    ],
    "fund_family": "ALPS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SHLD": {
-   "price": 65.33,
-   "price_display": "$65.33",
+   "price": 65.6,
+   "price_display": "$65.60",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1539348,
@@ -8941,11 +8941,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SMH": {
-   "price": 465.93,
-   "price_display": "$465.93",
+   "price": 443.85,
+   "price_display": "$443.85",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 10288467,
@@ -8956,7 +8956,7 @@
    "low_52w": 356.23,
    "pct_below_high": "-30.3%",
    "max_drawdown_1y": "-40.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+29.7%",
     "y1": "+31.5%",
@@ -9035,11 +9035,11 @@
     }
    ],
    "fund_family": "VanEck",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SMRF": {
-   "price": 17.7,
-   "price_display": "$17.70",
+   "price": 17.4,
+   "price_display": "$17.40",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 8084,
@@ -9150,22 +9150,22 @@
     }
    ],
    "fund_family": "ALPS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SOXX": {
-   "price": 147.52,
-   "price_display": "$147.52",
+   "price": 140.61,
+   "price_display": "$140.61",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 36157540,
+   "volume_avg": 36158281,
    "volume_display": "~36.2M/day",
-   "dollar_volume_avg": 5450353660,
+   "dollar_volume_avg": 5450463012,
    "dollar_volume_display": "~$5.5B/day",
    "high_52w": 218.34,
    "low_52w": 99.94,
    "pct_below_high": "-32.4%",
    "max_drawdown_1y": "-43.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+47.4%",
     "y1": "+48.1%",
@@ -9244,16 +9244,16 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SPCX": {
-   "price": 151.77,
-   "price_display": "$151.77",
+   "price": 150.35,
+   "price_display": "$150.35",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 104798522,
+   "volume_avg": 104806567,
    "volume_display": "~104.8M/day",
-   "dollar_volume_avg": 15196616225,
+   "dollar_volume_avg": 15197837131,
    "dollar_volume_display": "~$15.2B/day",
    "high_52w": 211.39,
    "low_52w": 108.27,
@@ -9274,19 +9274,19 @@
    "source": "Yahoo Finance"
   },
   "SPY": {
-   "price": 731.48,
-   "price_display": "$731.48",
+   "price": 728.7,
+   "price_display": "$728.70",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 52050130,
+   "volume_avg": 52051325,
    "volume_display": "~52.1M/day",
-   "dollar_volume_avg": 38538823521,
+   "dollar_volume_avg": 38539697813,
    "dollar_volume_display": "~$38.5B/day",
    "high_52w": 779.09,
    "low_52w": 631.97,
    "pct_below_high": "-6.1%",
    "max_drawdown_1y": "-11.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+8.5%",
     "y1": "+8.7%",
@@ -9405,11 +9405,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SPYI": {
-   "price": 50.55,
-   "price_display": "$50.55",
+   "price": 50.41,
+   "price_display": "$50.41",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 3268390,
@@ -9539,11 +9539,11 @@
     }
    ],
    "fund_family": "Neos Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "SVOL": {
-   "price": 13.79,
-   "price_display": "$13.79",
+   "price": 13.83,
+   "price_display": "$13.83",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 466778,
@@ -9554,7 +9554,7 @@
    "low_52w": 12.8,
    "pct_below_high": "-23.3%",
    "max_drawdown_1y": "-23.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-4.8%",
     "y1": "-4.5%",
@@ -9633,11 +9633,11 @@
     }
    ],
    "fund_family": "Simplify Asset Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "TAN": {
-   "price": 38.69,
-   "price_display": "$38.69",
+   "price": 38.13,
+   "price_display": "$38.13",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1386548,
@@ -9648,7 +9648,7 @@
    "low_52w": 33.97,
    "pct_below_high": "-47.7%",
    "max_drawdown_1y": "-54.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-21.2%",
     "y1": "-21.0%",
@@ -9739,11 +9739,11 @@
     }
    ],
    "fund_family": "Invesco",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "THNQ": {
-   "price": 83.41,
-   "price_display": "$83.41",
+   "price": 80.78,
+   "price_display": "$80.78",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 52825,
@@ -9754,7 +9754,7 @@
    "low_52w": 55.88,
    "pct_below_high": "-17.2%",
    "max_drawdown_1y": "-30.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+31.4%",
     "y1": "+29.8%",
@@ -9853,7 +9853,7 @@
     }
    ],
    "fund_family": "Robo Global",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "THNR": {
    "price": 25.77,
@@ -9945,11 +9945,11 @@
     }
    ],
    "fund_family": "Amplify ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "TPYP": {
-   "price": 43.13,
-   "price_display": "$43.13",
+   "price": 43.38,
+   "price_display": "$43.38",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 62810,
@@ -9960,7 +9960,7 @@
    "low_52w": 34.62,
    "pct_below_high": "-2.8%",
    "max_drawdown_1y": "-9.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+25.2%",
     "y1": "+27.6%",
@@ -10043,11 +10043,11 @@
     }
    ],
    "fund_family": "Tortoise Capital Advisors, LLC",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "UBOT": {
-   "price": 16.69,
-   "price_display": "$16.69",
+   "price": 16.33,
+   "price_display": "$16.33",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 16886,
@@ -10058,7 +10058,7 @@
    "low_52w": 12.74,
    "pct_below_high": "-47.9%",
    "max_drawdown_1y": "-60.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-34.2%",
     "y1": "-32.6%",
@@ -10112,11 +10112,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "UFO": {
-   "price": 42.17,
-   "price_display": "$42.17",
+   "price": 41.45,
+   "price_display": "$41.45",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 257978,
@@ -10127,7 +10127,7 @@
    "low_52w": 35.87,
    "pct_below_high": "-37.8%",
    "max_drawdown_1y": "-47.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+9.3%",
     "y1": "+9.8%",
@@ -10214,22 +10214,22 @@
     }
    ],
    "fund_family": "Procure ETF Trust II",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "UNG": {
-   "price": 10.17,
-   "price_display": "$10.17",
+   "price": 10.31,
+   "price_display": "$10.31",
    "currency": "USD",
    "price_asof": "2026-12-21",
-   "volume_avg": 24654281,
+   "volume_avg": 24655043,
    "volume_display": "~24.7M/day",
-   "dollar_volume_avg": 256525923,
+   "dollar_volume_avg": 256533672,
    "dollar_volume_display": "~$256.5M/day",
    "high_52w": 16.9,
    "low_52w": 9.0,
    "pct_below_high": "-39.8%",
    "max_drawdown_1y": "-46.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-17.0%",
     "y1": "-16.6%",
@@ -10249,11 +10249,11 @@
    "expense_ratio": 1.17,
    "yield_ttm": "0.0%",
    "fund_family": "USCF Investments",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URA": {
-   "price": 30.26,
-   "price_display": "$30.26",
+   "price": 30.03,
+   "price_display": "$30.03",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 4378273,
@@ -10264,7 +10264,7 @@
    "low_52w": 26.79,
    "pct_below_high": "-51.0%",
    "max_drawdown_1y": "-56.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-29.2%",
     "y1": "-30.9%",
@@ -10354,11 +10354,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URAA": {
-   "price": 11.04,
-   "price_display": "$11.04",
+   "price": 10.9,
+   "price_display": "$10.90",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 74935,
@@ -10428,11 +10428,11 @@
     }
    ],
    "fund_family": "Direxion Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URAN": {
-   "price": 28.73,
-   "price_display": "$28.73",
+   "price": 28.52,
+   "price_display": "$28.52",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 5994,
@@ -10537,11 +10537,11 @@
     }
    ],
    "fund_family": "Themes ETF Trust",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URNJ": {
-   "price": 15.0,
-   "price_display": "$15.00",
+   "price": 15.19,
+   "price_display": "$15.19",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 643438,
@@ -10635,11 +10635,11 @@
     }
    ],
    "fund_family": "Sprott",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URNM": {
-   "price": 37.49,
-   "price_display": "$37.49",
+   "price": 37.6,
+   "price_display": "$37.60",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 825584,
@@ -10650,7 +10650,7 @@
    "low_52w": 33.61,
    "pct_below_high": "-55.4%",
    "max_drawdown_1y": "-60.0%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-31.7%",
     "y1": "-32.7%",
@@ -10733,11 +10733,11 @@
     }
    ],
    "fund_family": "Sprott",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "URNU.L": {
-   "price": 17.7,
-   "price_display": "$17.70",
+   "price": 17.61,
+   "price_display": "$17.61",
    "currency": "USD",
    "price_asof": "2026-12-17",
    "volume_avg": 59421,
@@ -10843,11 +10843,11 @@
     }
    ],
    "fund_family": "Global X",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "UTES": {
-   "price": 77.8,
-   "price_display": "$77.80",
+   "price": 78.06,
+   "price_display": "$78.06",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 178900,
@@ -10858,7 +10858,7 @@
    "low_52w": 69.83,
    "pct_below_high": "-9.2%",
    "max_drawdown_1y": "-17.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+0.1%",
     "y1": "+1.0%",
@@ -10937,11 +10937,11 @@
     }
    ],
    "fund_family": "Virtus",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "VDE": {
-   "price": 167.53,
-   "price_display": "$167.53",
+   "price": 170.06,
+   "price_display": "$170.06",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 513690,
@@ -10952,7 +10952,7 @@
    "low_52w": 123.39,
    "pct_below_high": "-14.3%",
    "max_drawdown_1y": "-19.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+36.5%",
     "y1": "+39.3%",
@@ -11039,11 +11039,11 @@
     }
    ],
    "fund_family": "Vanguard",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "VOLT": {
-   "price": 33.73,
-   "price_display": "$33.73",
+   "price": 33.37,
+   "price_display": "$33.37",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 306268,
@@ -11144,11 +11144,11 @@
     }
    ],
    "fund_family": "Tema ETFs",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "VPU": {
-   "price": 184.84,
-   "price_display": "$184.84",
+   "price": 186.02,
+   "price_display": "$186.02",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 339590,
@@ -11159,7 +11159,7 @@
    "low_52w": 170.29,
    "pct_below_high": "-10.2%",
    "max_drawdown_1y": "-15.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+2.7%",
     "y1": "+3.6%",
@@ -11246,11 +11246,11 @@
     }
    ],
    "fund_family": "Vanguard",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "WAR": {
-   "price": 27.01,
-   "price_display": "$27.01",
+   "price": 26.11,
+   "price_display": "$26.11",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 10814,
@@ -11347,11 +11347,11 @@
     }
    ],
    "fund_family": "U.S. Global Investors",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "WCBR": {
-   "price": 57.41,
-   "price_display": "$57.41",
+   "price": 57.01,
+   "price_display": "$57.01",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 204870,
@@ -11362,7 +11362,7 @@
    "low_52w": 22.74,
    "pct_below_high": "0.0%",
    "max_drawdown_1y": "-20.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+106.1%",
     "y1": "+102.1%",
@@ -11441,11 +11441,11 @@
     }
    ],
    "fund_family": "WisdomTree",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "WQTM": {
-   "price": 28.06,
-   "price_display": "$28.06",
+   "price": 26.75,
+   "price_display": "$26.75",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 219656,
@@ -11545,11 +11545,11 @@
     }
    ],
    "fund_family": "WisdomTree",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "WTAI": {
-   "price": 34.3,
-   "price_display": "$34.30",
+   "price": 33.15,
+   "price_display": "$33.15",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 292632,
@@ -11560,7 +11560,7 @@
    "low_52w": 26.73,
    "pct_below_high": "-29.1%",
    "max_drawdown_1y": "-42.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+17.7%",
     "y1": "+19.1%",
@@ -11655,11 +11655,11 @@
     }
    ],
    "fund_family": "WisdomTree",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XAR": {
-   "price": 241.51,
-   "price_display": "$241.51",
+   "price": 238.0,
+   "price_display": "$238.00",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 351989,
@@ -11670,7 +11670,7 @@
    "low_52w": 205.58,
    "pct_below_high": "-18.6%",
    "max_drawdown_1y": "-30.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+0.3%",
     "y1": "+0.3%",
@@ -11749,11 +11749,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XBI": {
-   "price": 158.12,
-   "price_display": "$158.12",
+   "price": 155.5,
+   "price_display": "$155.50",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 9105851,
@@ -11764,7 +11764,7 @@
    "low_52w": 118.78,
    "pct_below_high": "-6.7%",
    "max_drawdown_1y": "-17.3%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+29.8%",
     "y1": "+28.7%",
@@ -11847,11 +11847,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XLE": {
-   "price": 60.55,
-   "price_display": "$60.55",
+   "price": 61.45,
+   "price_display": "$61.45",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 33559730,
@@ -11862,7 +11862,7 @@
    "low_52w": 44.13,
    "pct_below_high": "-13.5%",
    "max_drawdown_1y": "-18.7%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+39.0%",
     "y1": "+42.1%",
@@ -11941,11 +11941,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XLK": {
-   "price": 168.59,
-   "price_display": "$168.59",
+   "price": 164.74,
+   "price_display": "$164.74",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 12298371,
@@ -11956,7 +11956,7 @@
    "low_52w": 127.5,
    "pct_below_high": "-16.5%",
    "max_drawdown_1y": "-26.2%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+17.7%",
     "y1": "+17.4%",
@@ -12035,11 +12035,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XLU": {
-   "price": 42.84,
-   "price_display": "$42.84",
+   "price": 43.09,
+   "price_display": "$43.09",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 27866889,
@@ -12050,7 +12050,7 @@
    "low_52w": 39.25,
    "pct_below_high": "-10.2%",
    "max_drawdown_1y": "-16.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+3.3%",
     "y1": "+4.2%",
@@ -12129,11 +12129,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XLV": {
-   "price": 178.06,
-   "price_display": "$178.06",
+   "price": 178.54,
+   "price_display": "$178.54",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 10954176,
@@ -12144,7 +12144,7 @@
    "low_52w": 142.84,
    "pct_below_high": "-6.1%",
    "max_drawdown_1y": "-10.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+16.9%",
     "y1": "+17.3%",
@@ -12223,11 +12223,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XME": {
-   "price": 87.12,
-   "price_display": "$87.12",
+   "price": 87.91,
+   "price_display": "$87.91",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 1645711,
@@ -12238,7 +12238,7 @@
    "low_52w": 80.3,
    "pct_below_high": "-34.4%",
    "max_drawdown_1y": "-39.5%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "-15.5%",
     "y1": "-16.7%",
@@ -12325,11 +12325,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XNDX": {
-   "price": 22.75,
-   "price_display": "$22.75",
+   "price": 20.07,
+   "price_display": "$20.07",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 46193,
@@ -12357,11 +12357,11 @@
    "aum_display": "~$2M",
    "expense_ratio": 1.49,
    "fund_family": "AXS",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XOP": {
-   "price": 160.49,
-   "price_display": "$160.49",
+   "price": 163.87,
+   "price_display": "$163.87",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 2829192,
@@ -12372,7 +12372,7 @@
    "low_52w": 123.96,
    "pct_below_high": "-21.7%",
    "max_drawdown_1y": "-25.8%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+29.5%",
     "y1": "+31.2%",
@@ -12459,11 +12459,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XPH": {
-   "price": 68.61,
-   "price_display": "$68.61",
+   "price": 68.47,
+   "price_display": "$68.47",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 201244,
@@ -12474,7 +12474,7 @@
    "low_52w": 51.36,
    "pct_below_high": "-7.4%",
    "max_drawdown_1y": "-16.4%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+23.6%",
     "y1": "+23.4%",
@@ -12553,11 +12553,11 @@
     }
    ],
    "fund_family": "State Street Investment Management",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XT": {
-   "price": 71.66,
-   "price_display": "$71.66",
+   "price": 71.05,
+   "price_display": "$71.05",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 88040,
@@ -12568,7 +12568,7 @@
    "low_52w": 65.77,
    "pct_below_high": "-16.2%",
    "max_drawdown_1y": "-11.9%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+19.9%",
     "y1": "+19.8%",
@@ -12679,11 +12679,11 @@
     }
    ],
    "fund_family": "iShares",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XYLD": {
-   "price": 39.68,
-   "price_display": "$39.68",
+   "price": 39.53,
+   "price_display": "$39.53",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 632186,
@@ -12694,7 +12694,7 @@
    "low_52w": 37.9,
    "pct_below_high": "-5.5%",
    "max_drawdown_1y": "-9.1%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+8.6%",
     "y1": "+9.1%",
@@ -12808,11 +12808,11 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   },
   "XYLG": {
-   "price": 28.15,
-   "price_display": "$28.15",
+   "price": 28.16,
+   "price_display": "$28.16",
    "currency": "USD",
    "price_asof": "2026-12-21",
    "volume_avg": 52979,
@@ -12823,7 +12823,7 @@
    "low_52w": 25.66,
    "pct_below_high": "-6.3%",
    "max_drawdown_1y": "-10.6%",
-   "history_start": "2021-12-22",
+   "history_start": "2021-12-23",
    "performance": {
     "ytd": "+8.2%",
     "y1": "+8.5%",
@@ -12937,7 +12937,7 @@
     }
    ],
    "fund_family": "Global X Funds",
-   "profile_asof": "2026-12-22"
+   "profile_asof": "2026-12-23"
   }
  }
 }
